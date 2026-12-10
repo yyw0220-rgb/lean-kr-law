@@ -1,0 +1,1115 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-12-10T20:39:12.605709+00:00",
+  "status": "passed",
+  "scope": "선택한 Lean 정의·생성 인용 증거의 검증; 법률 자체의 무모순 증명 아님",
+  "declarations": [
+    {
+      "name": "KrLaw.Generated.arbitration_refs_000_checked",
+      "file": "KrLaw/Generated/RefsArbitration.lean",
+      "line": 44
+    },
+    {
+      "name": "KrLaw.Generated.arbitration_refs_000_sound",
+      "file": "KrLaw/Generated/RefsArbitration.lean",
+      "line": 46
+    },
+    {
+      "name": "KrLaw.Generated.arbitration_refs_001_checked",
+      "file": "KrLaw/Generated/RefsArbitration.lean",
+      "line": 83
+    },
+    {
+      "name": "KrLaw.Generated.arbitration_refs_001_sound",
+      "file": "KrLaw/Generated/RefsArbitration.lean",
+      "line": 85
+    },
+    {
+      "name": "KrLaw.Generated.arbitration_refs_002_checked",
+      "file": "KrLaw/Generated/RefsArbitration.lean",
+      "line": 122
+    },
+    {
+      "name": "KrLaw.Generated.arbitration_refs_002_sound",
+      "file": "KrLaw/Generated/RefsArbitration.lean",
+      "line": 124
+    },
+    {
+      "name": "KrLaw.Generated.arbitration_refs_003_checked",
+      "file": "KrLaw/Generated/RefsArbitration.lean",
+      "line": 138
+    },
+    {
+      "name": "KrLaw.Generated.arbitration_refs_003_sound",
+      "file": "KrLaw/Generated/RefsArbitration.lean",
+      "line": 140
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_000_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 44
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_000_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 46
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_001_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 83
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_001_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 85
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_002_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 122
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_002_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 124
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_003_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 161
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_003_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 163
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_004_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 200
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_004_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 202
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_005_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 239
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_005_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 241
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_006_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 278
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_006_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 280
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_007_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 317
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_007_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 319
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_008_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 356
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_008_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 358
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_009_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 395
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_009_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 397
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_010_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 434
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_010_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 436
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_011_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 473
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_011_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 475
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_012_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 512
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_012_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 514
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_013_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 551
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_013_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 553
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_014_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 590
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_014_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 592
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_015_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 629
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_015_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 631
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_016_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 668
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_016_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 670
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_017_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 707
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_017_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 709
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_018_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 746
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_018_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 748
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_019_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 785
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_019_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 787
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_020_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 824
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_020_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 826
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_021_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 863
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_021_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 865
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_022_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 902
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_022_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 904
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_023_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 941
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_023_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 943
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_024_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 980
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_024_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 982
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_025_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 1019
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_025_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 1021
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_026_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 1058
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_026_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 1060
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_027_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 1097
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_027_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 1099
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_028_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 1136
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_028_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 1138
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_029_checked",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 1166
+    },
+    {
+      "name": "KrLaw.Generated.civil_refs_029_sound",
+      "file": "KrLaw/Generated/RefsCivil.lean",
+      "line": 1168
+    },
+    {
+      "name": "KrLaw.Generated.constitution_refs_000_checked",
+      "file": "KrLaw/Generated/RefsConstitution.lean",
+      "line": 32
+    },
+    {
+      "name": "KrLaw.Generated.constitution_refs_000_sound",
+      "file": "KrLaw/Generated/RefsConstitution.lean",
+      "line": 34
+    },
+    {
+      "name": "KrLaw.Kernel.Model.incomplete_is_unresolved",
+      "file": "KrLaw/Kernel/Model.lean",
+      "line": 25
+    },
+    {
+      "name": "KrLaw.Kernel.Model.complete_true_is_established",
+      "file": "KrLaw/Kernel/Model.lean",
+      "line": 28
+    },
+    {
+      "name": "KrLaw.Kernel.Model.complete_false_is_refuted",
+      "file": "KrLaw/Kernel/Model.lean",
+      "line": 31
+    },
+    {
+      "name": "KrLaw.Kernel.Model.unresolved_is_not_refuted",
+      "file": "KrLaw/Kernel/Model.lean",
+      "line": 34
+    },
+    {
+      "name": "KrLaw.Kernel.Model.strictMajority_iff",
+      "file": "KrLaw/Kernel/Model.lean",
+      "line": 45
+    },
+    {
+      "name": "KrLaw.Kernel.Model.atLeastTwoThirds_iff",
+      "file": "KrLaw/Kernel/Model.lean",
+      "line": 49
+    },
+    {
+      "name": "KrLaw.Kernel.Model.exactly_half_is_not_majority",
+      "file": "KrLaw/Kernel/Model.lean",
+      "line": 53
+    },
+    {
+      "name": "KrLaw.Kernel.Model.exactly_two_thirds_is_included",
+      "file": "KrLaw/Kernel/Model.lean",
+      "line": 57
+    },
+    {
+      "name": "KrLaw.Structure.Sec.live_has",
+      "file": "KrLaw/Kernel/References.lean",
+      "line": 42
+    },
+    {
+      "name": "KrLaw.Structure.nth_mem",
+      "file": "KrLaw/Kernel/References.lean",
+      "line": 58
+    },
+    {
+      "name": "KrLaw.Structure.Loc.valid_has",
+      "file": "KrLaw/Kernel/References.lean",
+      "line": 97
+    },
+    {
+      "name": "KrLaw.Structure.Loc.available_live",
+      "file": "KrLaw/Kernel/References.lean",
+      "line": 112
+    },
+    {
+      "name": "KrLaw.Structure.Ref.ok_sound",
+      "file": "KrLaw/Kernel/References.lean",
+      "line": 140
+    },
+    {
+      "name": "KrLaw.Structure.Ref.all_sound",
+      "file": "KrLaw/Kernel/References.lean",
+      "line": 145
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.recorded_content_is_sufficient_for_article83",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 79
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.exchanged_accessible_electronics_are_sufficient",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 84
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.inaccessible_content_has_no_electronic_route",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 91
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.unexchanged_electronics_have_no_electronic_route",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 96
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.exchanged_uncontested_pleadings_are_sufficient",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 101
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.silence_without_exchanged_pleadings_is_insufficient",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 108
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.silence_without_an_assertion_is_insufficient",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 113
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.contested_assertion_has_no_pleadings_route",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 118
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.incorporated_reference_deems_existence",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 123
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.reference_without_incorporation_is_insufficient",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 129
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.reference_route_is_preserved_in_summary",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 134
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.writing_route_is_preserved_in_summary",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 139
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.signatures_do_not_change_the_modeled_routes",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 144
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.incomplete_inputs_are_unresolved",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 149
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.out_of_scope_is_unresolved",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 154
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.unsigned_recorded_counterexample",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 189
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.unsigned_electronic_counterexample",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 193
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.electronic_accessibility_boundary",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 197
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.pleadings_versus_ordinary_silence",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 201
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.incorporated_versus_bare_reference",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 205
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.form_does_not_establish_other_validity_requirements",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 209
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.a_signature_is_not_sufficient_for_a_modeled_route",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 215
+    },
+    {
+      "name": "KrLaw.Rules.Arbitration.not_every_recognized_route_requires_a_signature",
+      "file": "KrLaw/Rules/Arbitration.lean",
+      "line": 219
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.adult_has_no_modeled_minority_ground",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 64
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.consent_removes_modeled_ground",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 69
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.rights_only_removes_modeled_ground",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 74
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.release_only_removes_modeled_ground",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 79
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.permitted_disposal_removes_modeled_ground",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 84
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.permitted_business_removes_modeled_ground",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 89
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.business_permission_is_scoped",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 95
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.marriage_deeming_removes_modeled_ground",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 100
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.statutory_deceit_bar_removes_modeled_ground",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 105
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.missing_facts_are_not_a_negative_judgment",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 110
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.out_of_scope_is_unresolved",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 115
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.modeled_ground_requires_under19",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 120
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.eighteen_ordinary_is_candidate",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 146
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.nineteenth_birthday_boundary",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 149
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.consent_counterexample",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 152
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.rights_counterexample",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 156
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.release_counterexample",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 160
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.disposal_counterexample",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 164
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.business_counterexample",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 168
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.business_scope_boundary",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 172
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.marriage_counterexample",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 176
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.deceit_counterexample",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 180
+    },
+    {
+      "name": "KrLaw.Rules.Capacity.not_all_under19_acts_have_modeled_ground",
+      "file": "KrLaw/Rules/Capacity.lean",
+      "line": 184
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.unestablished_procedural_facts_are_unresolved",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 93
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.established_confirmation_has_positive_assessment",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 98
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.special_rule_blocks_the_general_route",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 104
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.general_route_iff",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 107
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.amendment_assembly_iff",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 116
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.amendment_quorum_implies_general_arithmetic",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 124
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.half_attendance_fails",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 136
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.half_yes_votes_fail",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 141
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.invalid_assembly_counts_fail",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 146
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.referendum_iff",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 152
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.exactly_half_turnout_fails",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 161
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.exactly_half_referendum_yes_fails",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 166
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.confirmation_requires_assembly",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 171
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.confirmation_requires_referendum",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 177
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.confirmation_requires_minimum_publication",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 183
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.no_referendum_cannot_be_confirmation",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 188
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.late_assembly_cannot_be_confirmation",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 193
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.late_referendum_cannot_be_confirmation",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 199
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.promulgation_is_distinct_from_confirmation",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 205
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.ordinary_majority_is_not_amendment_majority",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 215
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.two_thirds_boundary_300",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 219
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.referendum_strict_boundaries_1000",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 223
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.assembly_alone_does_not_confirm_amendment",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 240
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.process_boundary_example",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 244
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.confirmation_can_precede_promulgation",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 254
+    },
+    {
+      "name": "KrLaw.Rules.Constitution.not_every_ordinary_vote_passes_amendment",
+      "file": "KrLaw/Rules/Constitution.lean",
+      "line": 258
+    },
+    {
+      "name": "KrLaw.Rules.RelativeReferences.before_insertion_previous_three",
+      "file": "KrLaw/Rules/RelativeReferences.lean",
+      "line": 51
+    },
+    {
+      "name": "KrLaw.Rules.RelativeReferences.after_insertion_previous_three",
+      "file": "KrLaw/Rules/RelativeReferences.lean",
+      "line": 55
+    },
+    {
+      "name": "KrLaw.Rules.RelativeReferences.insertion_displaces_article50_under_ordinal_reading",
+      "file": "KrLaw/Rules/RelativeReferences.lean",
+      "line": 59
+    },
+    {
+      "name": "KrLaw.Rules.RelativeReferences.inserted_branch_enters_ordinal_targets",
+      "file": "KrLaw/Rules/RelativeReferences.lean",
+      "line": 64
+    },
+    {
+      "name": "KrLaw.Rules.RelativeReferences.ordinal_targets_are_not_insertion_stable",
+      "file": "KrLaw/Rules/RelativeReferences.lean",
+      "line": 69
+    },
+    {
+      "name": "KrLaw.Rules.RelativeReferences.explicit_targets_remain_available",
+      "file": "KrLaw/Rules/RelativeReferences.lean",
+      "line": 73
+    },
+    {
+      "name": "KrLaw.Rules.RelativeReferences.equal_target_counts_do_not_show_equal_targets",
+      "file": "KrLaw/Rules/RelativeReferences.lean",
+      "line": 78
+    },
+    {
+      "name": "KrLaw.Rules.RelativeReferences.previous_three_of_four",
+      "file": "KrLaw/Rules/RelativeReferences.lean",
+      "line": 85
+    }
+  ],
+  "theorem_count": 164,
+  "theorems_by_file": {
+    "KrLaw/Generated/RefsArbitration.lean": 8,
+    "KrLaw/Generated/RefsCivil.lean": 60,
+    "KrLaw/Generated/RefsConstitution.lean": 2,
+    "KrLaw/Kernel/Model.lean": 8,
+    "KrLaw/Kernel/References.lean": 6,
+    "KrLaw/Rules/Arbitration.lean": 23,
+    "KrLaw/Rules/Capacity.lean": 23,
+    "KrLaw/Rules/Constitution.lean": 26,
+    "KrLaw/Rules/RelativeReferences.lean": 8
+  },
+  "static_scan": {
+    "forbidden_findings": [],
+    "method": "중첩 주석과 문자열을 제외한 정적 토큰 검사; 전체 AST 분석 아님"
+  },
+  "input_sha256": {
+    "KrLaw/Audit.lean": "fec84b0d226f4c14574152c912160dba61859aac46c78814b96e619f352054cc",
+    "KrLaw/Generated/RefsArbitration.lean": "3e34b7cd4f6ba55b1e4c185ed959a910f29245397e6918b10a54b1afdeebe563",
+    "KrLaw/Generated/RefsCivil.lean": "680707c3d251f1eb15645f5dedf1e24076c07a7be5b1992a02755277e8ccdc1c",
+    "KrLaw/Generated/RefsConstitution.lean": "2552ec8df4224bb7d9a9b5a8eb9b668747b5b0654152406d15d89defcd0b9e91",
+    "KrLaw/Generated/Structure.lean": "e3c8beb7e29c32bdf9293755a8f67eed62eab559419b1a5643701e30e45b5aa5",
+    "KrLaw/Generated.lean": "0686ffca948b2b3be3b83dcc58ad01e890b88b490a7339cebb50ff149bb636e7",
+    "KrLaw/Kernel/Model.lean": "52b250559d53f39f5237cd6661d2757a58626e04e639d4afb0e2f7721b5494a0",
+    "KrLaw/Kernel/References.lean": "b7dd184dc3892f475d44a8f0bd7c5bc4cdf1fae443b333225b43f0293aa5953d",
+    "KrLaw/Rules/Arbitration.lean": "ebbeece951e79b175acf95dafa6d152f3f13ab138b8e1dac2f0b3dc019b5466e",
+    "KrLaw/Rules/Capacity.lean": "c1657602c7ced7b050292dbdae6d4901c50e516b52207429ada5bd9ae54fd1a2",
+    "KrLaw/Rules/Constitution.lean": "5398f5fddc6afd994b0b2064f546468953a582efb7b57821eded8119cd11f233",
+    "KrLaw/Rules/RelativeReferences.lean": "98b95131028b49a92ca26e9fc998a5dff82ae195b72544be6f01bdd337d82bf5",
+    "KrLaw/SemanticAudit.lean": "749348c9fe6b48091620f2d8b8fd8fd08c9864032a347a3e0cac323d25a9f309",
+    "KrLaw.lean": "a739eac51a1287caad8d82d030de00612322850f78703c9c649ad59fb5f91c77",
+    "data/official_articles.json": "91841c896ca9c5287b0343fd76d3ca322c82eb1a5b2fbf1681c13d278e9e2430",
+    "lakefile.toml": "569ff81c0eb3cd5020a59cdf9c4992640e8afafed7d3f77aa2a69df1528b27e4",
+    "lean-toolchain": "c723a8ffe242b3561a25f64dd9b0c0d795eecce4679cf7020c1397e7e3e94ba5",
+    "tools/verify.py": "6720e2a7d1b83a227a9684bc67ed78905fdef3a76d6c07cd1a747c7b3700e56d"
+  },
+  "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "build": {
+    "command": [
+      "lake",
+      "build",
+      "KrLaw"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 6.171,
+    "timed_out": false
+  },
+  "axiom_audit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "KrLaw/Audit.lean"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 0.587,
+    "timed_out": false,
+    "audited_count": 164,
+    "without_axioms": 72,
+    "with_axioms": 92,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unexpected_axioms": [],
+    "missing_theorems": [],
+    "unexpected_theorems": []
+  },
+  "mutations": [
+    {
+      "id": "nonexistent_reference_path",
+      "description": "실제 첫 인용의 목적지 경로만 p/999999로 변경",
+      "positive_goal": "actualFirst.ok = true",
+      "negative_goal": "changed.ok = true",
+      "actual_reference_batch": "KrLaw.Generated.constitution_refs_000",
+      "control": {
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--json",
+          ".verify_mutations_kv13jhh9/nonexistent_reference_path_positive.lean"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 0.39,
+        "timed_out": false
+      },
+      "mutant": {
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--json",
+          ".verify_mutations_kv13jhh9/nonexistent_reference_path_negative.lean"
+        ],
+        "exit_code": 1,
+        "elapsed_seconds": 0.434,
+        "timed_out": false
+      },
+      "diagnostics": [
+        {
+          "caption": "",
+          "data": "Tactic `decide` proved that the proposition\n  changed.ok = true\nis false",
+          "endPos": {
+            "column": 63,
+            "line": 11
+          },
+          "fileName": ".verify_mutations_kv13jhh9/nonexistent_reference_path_negative.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 49,
+            "line": 11
+          },
+          "severity": "error"
+        }
+      ],
+      "rejected_for_expected_reason": true
+    },
+    {
+      "id": "deleted_target_section",
+      "description": "경로가 존재하는 합성 목적지 조의 상태를 deleted로 변경",
+      "positive_goal": "goodRef.ok = true",
+      "negative_goal": "deletedRef.ok = true",
+      "actual_reference_batch": null,
+      "control": {
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--json",
+          ".verify_mutations_kv13jhh9/deleted_target_section_positive.lean"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 0.482,
+        "timed_out": false
+      },
+      "mutant": {
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--json",
+          ".verify_mutations_kv13jhh9/deleted_target_section_negative.lean"
+        ],
+        "exit_code": 1,
+        "elapsed_seconds": 0.637,
+        "timed_out": false
+      },
+      "diagnostics": [
+        {
+          "caption": "",
+          "data": "Tactic `decide` proved that the proposition\n  deletedRef.ok = true\nis false",
+          "endPos": {
+            "column": 66,
+            "line": 14
+          },
+          "fileName": ".verify_mutations_kv13jhh9/deleted_target_section_negative.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 52,
+            "line": 14
+          },
+          "severity": "error"
+        }
+      ],
+      "rejected_for_expected_reason": true
+    },
+    {
+      "id": "amendment_199_of_300",
+      "description": "재적 300명의 개헌 찬성 200을 199로 변경",
+      "positive_goal": "amendmentAssemblyVote ⟨300, 200, 200⟩ = true",
+      "negative_goal": "amendmentAssemblyVote ⟨300, 200, 199⟩ = true",
+      "actual_reference_batch": null,
+      "control": {
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--json",
+          ".verify_mutations_kv13jhh9/amendment_199_of_300_positive.lean"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 0.43,
+        "timed_out": false
+      },
+      "mutant": {
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--json",
+          ".verify_mutations_kv13jhh9/amendment_199_of_300_negative.lean"
+        ],
+        "exit_code": 1,
+        "elapsed_seconds": 0.43,
+        "timed_out": false
+      },
+      "diagnostics": [
+        {
+          "caption": "",
+          "data": "Tactic `decide` proved that the proposition\n  amendmentAssemblyVote { totalMembers := 300, presentMembers := 200, yesVotes := 199 } = true\nis false",
+          "endPos": {
+            "column": 90,
+            "line": 9
+          },
+          "fileName": ".verify_mutations_kv13jhh9/amendment_199_of_300_negative.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 76,
+            "line": 9
+          },
+          "severity": "error"
+        }
+      ],
+      "rejected_for_expected_reason": true
+    },
+    {
+      "id": "ordinary_exactly_half",
+      "description": "출석 300명의 일반의결 찬성 151을 150으로 변경",
+      "positive_goal": "article49Arithmetic ⟨300, 300, 151⟩ = true",
+      "negative_goal": "article49Arithmetic ⟨300, 300, 150⟩ = true",
+      "actual_reference_batch": null,
+      "control": {
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--json",
+          ".verify_mutations_kv13jhh9/ordinary_exactly_half_positive.lean"
+        ],
+        "exit_code": 0,
+        "elapsed_seconds": 0.397,
+        "timed_out": false
+      },
+      "mutant": {
+        "command": [
+          "lake",
+          "env",
+          "lean",
+          "--json",
+          ".verify_mutations_kv13jhh9/ordinary_exactly_half_negative.lean"
+        ],
+        "exit_code": 1,
+        "elapsed_seconds": 0.32,
+        "timed_out": false
+      },
+      "diagnostics": [
+        {
+          "caption": "",
+          "data": "Tactic `decide` proved that the proposition\n  article49Arithmetic { totalMembers := 300, presentMembers := 300, yesVotes := 150 } = true\nis false",
+          "endPos": {
+            "column": 88,
+            "line": 9
+          },
+          "fileName": ".verify_mutations_kv13jhh9/ordinary_exactly_half_negative.lean",
+          "isSilent": false,
+          "keepFullRange": false,
+          "kind": "[anonymous]",
+          "pos": {
+            "column": 74,
+            "line": 9
+          },
+          "severity": "error"
+        }
+      ],
+      "rejected_for_expected_reason": true
+    }
+  ],
+  "mutation_controls_passed": 4,
+  "mutations_rejected_for_expected_reason": 4,
+  "source_snapshot_stable": true,
+  "changed_inputs_during_verification": [],
+  "official_summary_at_finish": {
+    "articles": 1373,
+    "indexed_nodes": 3878,
+    "lean_certificate_batches": 35,
+    "lean_reference_claims_generated": 1076
+  },
+  "official_summary_sha256": "e9aedbf0f6d356d57678b513f8764dba9cf3367f08a799eb5457fa3239c581c6",
+  "finished_at_utc": "2026-12-10T20:39:23.093309+00:00"
+}

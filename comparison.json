@@ -1,0 +1,194 @@
+{
+  "status": "passed",
+  "lean": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "lake": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+  "scope": "선택한 Lean 원문 본문과 실행 결과를 비교했다. 법률 해석의 정확성은 별도 문제다.",
+  "clean_builds": true,
+  "project_commands": [
+    "lake build",
+    "lake env lean KrLaw/Audit.lean"
+  ],
+  "standalone_commands": [
+    "lean KrLaw.lean",
+    "lake build"
+  ],
+  "standalone_sha256": "9777b3ac91cb0d1813fa4e16c3a81c39371ef3b0a6898c934fe2e090d6cca455",
+  "generator_sha256": "65af193577c0b04401cafceefc649828c3927aa2928f083d63951c001db50877",
+  "config_sha256": {
+    "lakefile.toml": "569ff81c0eb3cd5020a59cdf9c4992640e8afafed7d3f77aa2a69df1528b27e4",
+    "lean-toolchain": "c723a8ffe242b3561a25f64dd9b0c0d795eecce4679cf7020c1397e7e3e94ba5"
+  },
+  "upstream_cc0_sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+  "upstream_cc0_verbatim": true,
+  "all_module_bodies_verbatim_except_imports": true,
+  "source_modules": [
+    {
+      "source": "KrLaw/Kernel/References.lean",
+      "sha256": "b7dd184dc3892f475d44a8f0bd7c5bc4cdf1fae443b333225b43f0293aa5953d",
+      "imports": [],
+      "theorems": 6,
+      "body_sha256": "b7dd184dc3892f475d44a8f0bd7c5bc4cdf1fae443b333225b43f0293aa5953d",
+      "body_byte_start": 1275,
+      "body_byte_end_exclusive": 6618
+    },
+    {
+      "source": "KrLaw/Generated/Structure.lean",
+      "sha256": "e3c8beb7e29c32bdf9293755a8f67eed62eab559419b1a5643701e30e45b5aa5",
+      "imports": [
+        "KrLaw.Kernel.References"
+      ],
+      "theorems": 0,
+      "body_sha256": "fb7a74820b318842eb49a1862810c4cff26a72a44c9405dcfb0c3dc5aab7b754",
+      "body_byte_start": 6749,
+      "body_byte_end_exclusive": 167239
+    },
+    {
+      "source": "KrLaw/Generated/RefsConstitution.lean",
+      "sha256": "2552ec8df4224bb7d9a9b5a8eb9b668747b5b0654152406d15d89defcd0b9e91",
+      "imports": [
+        "KrLaw.Generated.Structure"
+      ],
+      "theorems": 2,
+      "body_sha256": "2147a9547c59051b00356b6625f0956cd22f1bad4df52e250d1f6c4d88cf48e1",
+      "body_byte_start": 167377,
+      "body_byte_end_exclusive": 169565
+    },
+    {
+      "source": "KrLaw/Generated/RefsCivil.lean",
+      "sha256": "680707c3d251f1eb15645f5dedf1e24076c07a7be5b1992a02755277e8ccdc1c",
+      "imports": [
+        "KrLaw.Generated.Structure"
+      ],
+      "theorems": 60,
+      "body_sha256": "2dcf7d2a1af51732efa6643c59e1d24b4bb2a09642f19189e90a713419e213f6",
+      "body_byte_start": 169696,
+      "body_byte_end_exclusive": 247987
+    },
+    {
+      "source": "KrLaw/Generated/RefsArbitration.lean",
+      "sha256": "3e34b7cd4f6ba55b1e4c185ed959a910f29245397e6918b10a54b1afdeebe563",
+      "imports": [
+        "KrLaw.Generated.Structure"
+      ],
+      "theorems": 8,
+      "body_sha256": "4f82446d3dd1a90e025029f42a972775f4b6910b699815d8e700e25752e0fa82",
+      "body_byte_start": 248124,
+      "body_byte_end_exclusive": 258458
+    },
+    {
+      "source": "KrLaw/Generated.lean",
+      "sha256": "0686ffca948b2b3be3b83dcc58ad01e890b88b490a7339cebb50ff149bb636e7",
+      "imports": [
+        "KrLaw.Generated.Structure",
+        "KrLaw.Generated.RefsConstitution",
+        "KrLaw.Generated.RefsCivil",
+        "KrLaw.Generated.RefsArbitration"
+      ],
+      "theorems": 0,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "body_byte_start": 258579,
+      "body_byte_end_exclusive": 258579
+    },
+    {
+      "source": "KrLaw/Kernel/Model.lean",
+      "sha256": "52b250559d53f39f5237cd6661d2757a58626e04e639d4afb0e2f7721b5494a0",
+      "imports": [
+        "Std"
+      ],
+      "theorems": 8,
+      "body_sha256": "1bcd35c0fc9fcff50b80714ae9bcb9f4524ffb01aebd83ce1e7546ca1ac467cc",
+      "body_byte_start": 258703,
+      "body_byte_end_exclusive": 260705
+    },
+    {
+      "source": "KrLaw/Rules/Capacity.lean",
+      "sha256": "c1657602c7ced7b050292dbdae6d4901c50e516b52207429ada5bd9ae54fd1a2",
+      "imports": [
+        "KrLaw.Kernel.Model"
+      ],
+      "theorems": 23,
+      "body_sha256": "3af5718225287f0f046c2549a745fa94bc664b82b0868ba3a55fe75786bb4e9d",
+      "body_byte_start": 260831,
+      "body_byte_end_exclusive": 268790
+    },
+    {
+      "source": "KrLaw/Rules/Arbitration.lean",
+      "sha256": "ebbeece951e79b175acf95dafa6d152f3f13ab138b8e1dac2f0b3dc019b5466e",
+      "imports": [
+        "KrLaw.Kernel.Model"
+      ],
+      "theorems": 23,
+      "body_sha256": "0efbb724ee491688fa46251d7a8af120334745892cfd0ceddc8320049d9143d0",
+      "body_byte_start": 268919,
+      "body_byte_end_exclusive": 278349
+    },
+    {
+      "source": "KrLaw/Rules/Constitution.lean",
+      "sha256": "5398f5fddc6afd994b0b2064f546468953a582efb7b57821eded8119cd11f233",
+      "imports": [
+        "KrLaw.Kernel.Model"
+      ],
+      "theorems": 26,
+      "body_sha256": "260360e287a35576329bee4c99362167402496c34fa0f04c8ec86e5b5c7b4f3d",
+      "body_byte_start": 278479,
+      "body_byte_end_exclusive": 289994
+    },
+    {
+      "source": "KrLaw/Rules/RelativeReferences.lean",
+      "sha256": "98b95131028b49a92ca26e9fc998a5dff82ae195b72544be6f01bdd337d82bf5",
+      "imports": [
+        "KrLaw.Kernel.Model"
+      ],
+      "theorems": 8,
+      "body_sha256": "11765e32a466bfa10f2b5ad058f31515b3ecfd74009238ecc3c0f6872166f9d5",
+      "body_byte_start": 290130,
+      "body_byte_end_exclusive": 293916
+    },
+    {
+      "source": "KrLaw.lean",
+      "sha256": "a739eac51a1287caad8d82d030de00612322850f78703c9c649ad59fb5f91c77",
+      "imports": [
+        "KrLaw.Generated",
+        "KrLaw.Rules.Capacity",
+        "KrLaw.Rules.Arbitration",
+        "KrLaw.Rules.Constitution",
+        "KrLaw.Rules.RelativeReferences"
+      ],
+      "theorems": 0,
+      "body_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "body_byte_start": 294027,
+      "body_byte_end_exclusive": 294028
+    },
+    {
+      "source": "KrLaw/Audit.lean",
+      "sha256": "fec84b0d226f4c14574152c912160dba61859aac46c78814b96e619f352054cc",
+      "imports": [
+        "KrLaw.Generated.RefsArbitration",
+        "KrLaw.Generated.RefsCivil",
+        "KrLaw.Generated.RefsConstitution",
+        "KrLaw.Kernel.Model",
+        "KrLaw.Kernel.References",
+        "KrLaw.Rules.Arbitration",
+        "KrLaw.Rules.Capacity",
+        "KrLaw.Rules.Constitution",
+        "KrLaw.Rules.RelativeReferences"
+      ],
+      "theorems": 0,
+      "body_sha256": "bc7ad6fa623a29e5fde81a2813b075f9b13b7f2d37f0ed1bcdec571ccee08bce",
+      "body_byte_start": 294145,
+      "body_byte_end_exclusive": 304704
+    }
+  ],
+  "theorems": 164,
+  "theorems_without_axioms": 72,
+  "theorems_with_axioms": 92,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "all_theorem_names_and_dependencies_equal": true,
+  "audit_output_identical": true,
+  "project_audit_sha256": "c6225586f9eb1610a546aeeb7b291e85664c3c729ca77fdc88afb1c1f4d0df2d",
+  "standalone_audit_sha256": "c6225586f9eb1610a546aeeb7b291e85664c3c729ca77fdc88afb1c1f4d0df2d"
+}

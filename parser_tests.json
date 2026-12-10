@@ -1,0 +1,22 @@
+{
+  "tests_run": 59,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "status": "passed",
+  "tested_scope": "tests/test_parser.py의 합성·고정 사본·공식 조문 사례. 전체 인용의 정밀도·재현율 평가 아님.",
+  "command": [
+    "python3",
+    "tools/run_tests.py"
+  ],
+  "python_version": "3.12.16",
+  "elapsed_seconds": 0.357,
+  "source_hashes": {
+    "tools/korean_refs.py": "5d0bff75197bf18f1e22cfbf580fbe5ac6463748c9335ca490bb5ce4b4bed939",
+    "tools/run_audit.py": "01bf292bb577277e251af3ba6449f95c8395b54643a882bed6df401fe135a946",
+    "data/official_articles.json": "91841c896ca9c5287b0343fd76d3ca322c82eb1a5b2fbf1681c13d278e9e2430",
+    "tests/test_parser.py": "91273396d01644d72b51739e8f7d67e3fc30fc843ea6719fc9a206c116d4b445"
+  },
+  "source_snapshot_stable": true,
+  "actual_exit_code": 0
+}

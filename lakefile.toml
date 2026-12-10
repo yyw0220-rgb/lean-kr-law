@@ -1,0 +1,7 @@
+name = "lean-kr-law"
+version = "0.1.0"
+defaultTargets = ["KrLaw"]
+
+[[lean_lib]]
+name = "KrLaw"
+

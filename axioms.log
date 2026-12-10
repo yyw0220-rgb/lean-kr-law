@@ -1,0 +1,164 @@
+'KrLaw.Generated.arbitration_refs_000_checked' does not depend on any axioms
+'KrLaw.Generated.arbitration_refs_000_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.arbitration_refs_001_checked' does not depend on any axioms
+'KrLaw.Generated.arbitration_refs_001_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.arbitration_refs_002_checked' does not depend on any axioms
+'KrLaw.Generated.arbitration_refs_002_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.arbitration_refs_003_checked' does not depend on any axioms
+'KrLaw.Generated.arbitration_refs_003_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_000_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_000_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_001_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_001_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_002_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_002_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_003_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_003_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_004_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_004_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_005_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_005_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_006_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_006_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_007_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_007_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_008_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_008_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_009_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_009_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_010_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_010_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_011_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_011_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_012_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_012_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_013_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_013_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_014_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_014_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_015_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_015_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_016_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_016_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_017_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_017_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_018_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_018_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_019_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_019_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_020_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_020_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_021_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_021_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_022_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_022_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_023_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_023_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_024_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_024_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_025_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_025_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_026_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_026_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_027_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_027_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_028_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_028_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.civil_refs_029_checked' does not depend on any axioms
+'KrLaw.Generated.civil_refs_029_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Generated.constitution_refs_000_checked' does not depend on any axioms
+'KrLaw.Generated.constitution_refs_000_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Kernel.Model.incomplete_is_unresolved' does not depend on any axioms
+'KrLaw.Kernel.Model.complete_true_is_established' does not depend on any axioms
+'KrLaw.Kernel.Model.complete_false_is_refuted' does not depend on any axioms
+'KrLaw.Kernel.Model.unresolved_is_not_refuted' does not depend on any axioms
+'KrLaw.Kernel.Model.strictMajority_iff' depends on axioms: [propext]
+'KrLaw.Kernel.Model.atLeastTwoThirds_iff' depends on axioms: [propext]
+'KrLaw.Kernel.Model.exactly_half_is_not_majority' depends on axioms: [propext]
+'KrLaw.Kernel.Model.exactly_two_thirds_is_included' depends on axioms: [propext, Quot.sound]
+'KrLaw.Structure.Sec.live_has' depends on axioms: [propext, Quot.sound]
+'KrLaw.Structure.nth_mem' depends on axioms: [propext]
+'KrLaw.Structure.Loc.valid_has' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Structure.Loc.available_live' depends on axioms: [propext, Quot.sound]
+'KrLaw.Structure.Ref.ok_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Structure.Ref.all_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrLaw.Rules.Arbitration.recorded_content_is_sufficient_for_article83' depends on axioms: [propext]
+'KrLaw.Rules.Arbitration.exchanged_accessible_electronics_are_sufficient' depends on axioms: [propext]
+'KrLaw.Rules.Arbitration.inaccessible_content_has_no_electronic_route' depends on axioms: [propext]
+'KrLaw.Rules.Arbitration.unexchanged_electronics_have_no_electronic_route' depends on axioms: [propext]
+'KrLaw.Rules.Arbitration.exchanged_uncontested_pleadings_are_sufficient' depends on axioms: [propext]
+'KrLaw.Rules.Arbitration.silence_without_exchanged_pleadings_is_insufficient' depends on axioms: [propext]
+'KrLaw.Rules.Arbitration.silence_without_an_assertion_is_insufficient' depends on axioms: [propext]
+'KrLaw.Rules.Arbitration.contested_assertion_has_no_pleadings_route' depends on axioms: [propext]
+'KrLaw.Rules.Arbitration.incorporated_reference_deems_existence' depends on axioms: [propext]
+'KrLaw.Rules.Arbitration.reference_without_incorporation_is_insufficient' depends on axioms: [propext]
+'KrLaw.Rules.Arbitration.reference_route_is_preserved_in_summary' depends on axioms: [propext]
+'KrLaw.Rules.Arbitration.writing_route_is_preserved_in_summary' depends on axioms: [propext]
+'KrLaw.Rules.Arbitration.signatures_do_not_change_the_modeled_routes' does not depend on any axioms
+'KrLaw.Rules.Arbitration.incomplete_inputs_are_unresolved' depends on axioms: [propext]
+'KrLaw.Rules.Arbitration.out_of_scope_is_unresolved' depends on axioms: [propext]
+'KrLaw.Rules.Arbitration.unsigned_recorded_counterexample' does not depend on any axioms
+'KrLaw.Rules.Arbitration.unsigned_electronic_counterexample' does not depend on any axioms
+'KrLaw.Rules.Arbitration.electronic_accessibility_boundary' does not depend on any axioms
+'KrLaw.Rules.Arbitration.pleadings_versus_ordinary_silence' does not depend on any axioms
+'KrLaw.Rules.Arbitration.incorporated_versus_bare_reference' does not depend on any axioms
+'KrLaw.Rules.Arbitration.form_does_not_establish_other_validity_requirements' does not depend on any axioms
+'KrLaw.Rules.Arbitration.a_signature_is_not_sufficient_for_a_modeled_route' does not depend on any axioms
+'KrLaw.Rules.Arbitration.not_every_recognized_route_requires_a_signature' does not depend on any axioms
+'KrLaw.Rules.Capacity.adult_has_no_modeled_minority_ground' depends on axioms: [propext]
+'KrLaw.Rules.Capacity.consent_removes_modeled_ground' depends on axioms: [propext]
+'KrLaw.Rules.Capacity.rights_only_removes_modeled_ground' depends on axioms: [propext]
+'KrLaw.Rules.Capacity.release_only_removes_modeled_ground' depends on axioms: [propext]
+'KrLaw.Rules.Capacity.permitted_disposal_removes_modeled_ground' depends on axioms: [propext]
+'KrLaw.Rules.Capacity.permitted_business_removes_modeled_ground' depends on axioms: [propext]
+'KrLaw.Rules.Capacity.business_permission_is_scoped' depends on axioms: [propext]
+'KrLaw.Rules.Capacity.marriage_deeming_removes_modeled_ground' depends on axioms: [propext]
+'KrLaw.Rules.Capacity.statutory_deceit_bar_removes_modeled_ground' depends on axioms: [propext]
+'KrLaw.Rules.Capacity.missing_facts_are_not_a_negative_judgment' depends on axioms: [propext]
+'KrLaw.Rules.Capacity.out_of_scope_is_unresolved' depends on axioms: [propext]
+'KrLaw.Rules.Capacity.modeled_ground_requires_under19' depends on axioms: [propext, Quot.sound]
+'KrLaw.Rules.Capacity.eighteen_ordinary_is_candidate' does not depend on any axioms
+'KrLaw.Rules.Capacity.nineteenth_birthday_boundary' does not depend on any axioms
+'KrLaw.Rules.Capacity.consent_counterexample' does not depend on any axioms
+'KrLaw.Rules.Capacity.rights_counterexample' does not depend on any axioms
+'KrLaw.Rules.Capacity.release_counterexample' does not depend on any axioms
+'KrLaw.Rules.Capacity.disposal_counterexample' does not depend on any axioms
+'KrLaw.Rules.Capacity.business_counterexample' does not depend on any axioms
+'KrLaw.Rules.Capacity.business_scope_boundary' does not depend on any axioms
+'KrLaw.Rules.Capacity.marriage_counterexample' does not depend on any axioms
+'KrLaw.Rules.Capacity.deceit_counterexample' does not depend on any axioms
+'KrLaw.Rules.Capacity.not_all_under19_acts_have_modeled_ground' depends on axioms: [propext]
+'KrLaw.Rules.Constitution.unestablished_procedural_facts_are_unresolved' depends on axioms: [propext]
+'KrLaw.Rules.Constitution.established_confirmation_has_positive_assessment' depends on axioms: [propext]
+'KrLaw.Rules.Constitution.special_rule_blocks_the_general_route' does not depend on any axioms
+'KrLaw.Rules.Constitution.general_route_iff' depends on axioms: [propext]
+'KrLaw.Rules.Constitution.amendment_assembly_iff' depends on axioms: [propext]
+'KrLaw.Rules.Constitution.amendment_quorum_implies_general_arithmetic' depends on axioms: [propext, Quot.sound]
+'KrLaw.Rules.Constitution.half_attendance_fails' depends on axioms: [propext]
+'KrLaw.Rules.Constitution.half_yes_votes_fail' depends on axioms: [propext]
+'KrLaw.Rules.Constitution.invalid_assembly_counts_fail' depends on axioms: [propext, Quot.sound]
+'KrLaw.Rules.Constitution.referendum_iff' depends on axioms: [propext]
+'KrLaw.Rules.Constitution.exactly_half_turnout_fails' depends on axioms: [propext]
+'KrLaw.Rules.Constitution.exactly_half_referendum_yes_fails' depends on axioms: [propext]
+'KrLaw.Rules.Constitution.confirmation_requires_assembly' depends on axioms: [propext]
+'KrLaw.Rules.Constitution.confirmation_requires_referendum' depends on axioms: [propext]
+'KrLaw.Rules.Constitution.confirmation_requires_minimum_publication' depends on axioms: [propext]
+'KrLaw.Rules.Constitution.no_referendum_cannot_be_confirmation' depends on axioms: [propext]
+'KrLaw.Rules.Constitution.late_assembly_cannot_be_confirmation' depends on axioms: [propext, Quot.sound]
+'KrLaw.Rules.Constitution.late_referendum_cannot_be_confirmation' depends on axioms: [propext, Quot.sound]
+'KrLaw.Rules.Constitution.promulgation_is_distinct_from_confirmation' does not depend on any axioms
+'KrLaw.Rules.Constitution.ordinary_majority_is_not_amendment_majority' does not depend on any axioms
+'KrLaw.Rules.Constitution.two_thirds_boundary_300' does not depend on any axioms
+'KrLaw.Rules.Constitution.referendum_strict_boundaries_1000' does not depend on any axioms
+'KrLaw.Rules.Constitution.assembly_alone_does_not_confirm_amendment' does not depend on any axioms
+'KrLaw.Rules.Constitution.process_boundary_example' does not depend on any axioms
+'KrLaw.Rules.Constitution.confirmation_can_precede_promulgation' does not depend on any axioms
+'KrLaw.Rules.Constitution.not_every_ordinary_vote_passes_amendment' depends on axioms: [propext]
+'KrLaw.Rules.RelativeReferences.before_insertion_previous_three' does not depend on any axioms
+'KrLaw.Rules.RelativeReferences.after_insertion_previous_three' does not depend on any axioms
+'KrLaw.Rules.RelativeReferences.insertion_displaces_article50_under_ordinal_reading' depends on axioms: [propext]
+'KrLaw.Rules.RelativeReferences.inserted_branch_enters_ordinal_targets' depends on axioms: [propext]
+'KrLaw.Rules.RelativeReferences.ordinal_targets_are_not_insertion_stable' does not depend on any axioms
+'KrLaw.Rules.RelativeReferences.explicit_targets_remain_available' does not depend on any axioms
+'KrLaw.Rules.RelativeReferences.equal_target_counts_do_not_show_equal_targets' does not depend on any axioms
+'KrLaw.Rules.RelativeReferences.previous_three_of_four' does not depend on any axioms

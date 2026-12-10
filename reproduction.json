@@ -1,0 +1,25 @@
+{
+  "reverified_kst": "2026-12-11",
+  "data_as_of": "2026-12-08",
+  "original_manifest_files_verified": 104,
+  "original_archive_sha256": "ca1ac90a788ba83230258729670788d677d903a1586f0ea1bbe37dd6a737ace1",
+  "official_json_reextraction_byte_identical": true,
+  "official_manifest_reextraction_byte_identical": true,
+  "official_references_csv_byte_identical": true,
+  "generated_lean_sources_byte_identical": true,
+  "corpus_commit": "2153885f2f9ed386d079356fab71458b53a797ad",
+  "rerun_at_utc": "2026-12-10T20:42:57.972361+00:00",
+  "rerun_elapsed_seconds": 85.7,
+  "corpus_inventory_same_except_time_and_location": true,
+  "relative_rows_equal": 77,
+  "all_exploratory_rows_equal": true,
+  "uncompressed_sha256": {
+    "references.jsonl.gz": "1c2f04dffe564000cb77eafa1170832322636a315511dc835f26f334f9ffccc5",
+    "candidates.jsonl.gz": "da14a5a99c05c5c0b3cecfac65e21574b2c61a70f302a1ba1338e12a28873b3f"
+  },
+  "retained_exploratory_sha256": {
+    "results/exploratory/summary.json": "5cdd994e3bc755fb9020dbd246cc9d5849feba0de1bccea1bacee84a0afdc9bf",
+    "results/relative_reference_candidates.json": "eb3be996a1570cd73a7c7844aff2d1832caf73d6fb836b842a7d995d2d56b159"
+  },
+  "logs": "실행 경로만 정규화했다. 광역 탐색은 최초 실행 집계를 보존하고 독립 재실행의 결과와 대조했다."
+}

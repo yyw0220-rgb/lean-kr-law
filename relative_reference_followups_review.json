@@ -1,0 +1,411 @@
+{
+  "schema_version": "1.1",
+  "as_of": "2026-12-08",
+  "scope": "2026-12-08에 식별한 두 상대인용 후보의 문언·시행본 대조와 2026-12-11의 연혁·해석 보충 검토",
+  "candidate_count": 2,
+  "newly_confirmed_legal_errors": 0,
+  "known_drafting_issues_added": 0,
+  "novelty_assessed": false,
+  "not_added_to_official_three_law_counts": true,
+  "method_note": "as_of와 cases의 기본 필드는 최초 검토 당시 기록이다. branch_history의 확인 여부와 not_checked는 최초 검토에만 해당한다. 보충 검증 결과는 각 cases의 supplemental_review에서 별도로 기록한다. 두 산정 방식은 법적 해석의 전부를 열거하지 않으며 어느 쪽도 정답으로 지정하지 않는다.",
+  "cases": [
+    {
+      "case_id": "COMMERCIAL-525-2",
+      "law_title": "상법",
+      "source_article": "525",
+      "source_paragraph": "2",
+      "quote": "전2조의 규정은 전항의 합병계약서에 준용한다.",
+      "status": "candidate_only_no_legal_error_confirmed",
+      "is_confirmed_legal_error": false,
+      "is_newly_discovered_legal_error": false,
+      "novelty_assessed": false,
+      "version": {
+        "law_number": "법률 제21044호",
+        "promulgated": "2025-09-09",
+        "effective": "2026-09-10",
+        "lsiSeq": "273629",
+        "current_version_check": "공식 현행법령 검색목록과 현재 본문 머리말 대조",
+        "replaces_initial_review_version": {
+          "law_number": "법률 제20991호",
+          "effective": "2026-07-23",
+          "lsiSeq": "272919"
+        },
+        "pending_versions_excluded": [
+          "2027-01-01 시행예정 제21448호",
+          "2027-01-01 시행예정 제20991호"
+        ]
+      },
+      "current_preceding_window": [
+        "523",
+        "523_2",
+        "524"
+      ],
+      "ordinal_hypothesis_targets": [
+        "523_2",
+        "524"
+      ],
+      "base_number_hypothesis_targets": [
+        "523",
+        "524"
+      ],
+      "target_context": {
+        "523": "흡수합병의 합병계약서 기재사항",
+        "523_2": "합병대가가 모회사주식인 경우의 특칙",
+        "524": "신설합병의 합병계약서 기재사항",
+        "525_1": "합명회사 또는 합자회사가 참여하고 존속·신설 회사가 주식회사인 합병에서 총사원 동의와 계약서 작성"
+      },
+      "branch_history": {
+        "article": "523_2",
+        "new_article_note_date": "2011-04-14",
+        "basis": "현재 본문의 본조신설 주석",
+        "enactment_law_number_independently_checked": false,
+        "effective_date_independently_checked": false
+      },
+      "review": "본문의 상대인용과 두 대상 산정 방식의 차이는 확인하였다. 계약서 기재사항과 모회사주식 특칙의 적용관계를 읽어야 하므로 목록 차이를 오류로 확정하지 않는다.",
+      "not_checked": [
+        "관련 신설 개정문 전체",
+        "제525조제2항의 인용범위를 확정하는 판례·유권해석",
+        "동일 문제의 선행연구와 신규성"
+      ],
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260910&lsiSeq=273629"
+        },
+        {
+          "url": "https://www.law.go.kr/lsSc.do?menuId=1&query=%EC%83%81%EB%B2%95"
+        }
+      ],
+      "supplemental_review": {
+        "reviewed_on": "2026-12-11",
+        "same_reviewed_version": true,
+        "verified_lsiSeq": "273629",
+        "status": "candidate_only_no_legal_error_confirmed",
+        "authoritative_resolution_found": false,
+        "interpretive_conclusion": "제523조 및 제524조를 함께 적용하는 해석을 뒷받침하는 자료가 있다. 직전 두 조를 세어 얻는 제523조의2·제524조를 근거로 제523조가 법적으로 배제된다고 단정할 수 없다. 모회사주식 특칙의 구체적인 적용 여부와 실제 합병의 효력은 판단하지 않았다.",
+        "amendments": [
+          {
+            "law_number": "법률 제10600호",
+            "promulgated": "2011-04-14",
+            "effective": "2012-04-15",
+            "change": "제523조와 제524조를 개정하고 제523조의2를 신설했다. 해당 개정문에서 제525조제2항의 변경 명령은 확인되지 않았다.",
+            "source_ids": [
+              "C-HISTORY",
+              "C-2012"
+            ]
+          },
+          {
+            "law_number": "법률 제13523호",
+            "promulgated": "2015-12-01",
+            "effective": "2016-03-02",
+            "change": "제524조제5호의 전조제5호와 제6호라는 인용을 제523조제5호 및 제6호로 명시했다. 제525조제2항의 지칭 범위를 직접 확정한 자료는 아니다.",
+            "source_ids": [
+              "C-2012",
+              "C-HISTORY"
+            ]
+          }
+        ],
+        "interpretive_evidence": [
+          {
+            "source_id": "C-EN-2011",
+            "version_label": "Act No. 10696, May 23, 2011",
+            "article_523_2_included": true,
+            "article_525_2_rendering": "Articles 523 and 524",
+            "explicit_targets": [
+              "523",
+              "524"
+            ],
+            "weight": "가지조문이 있는 판본에도 두 본조를 명시한 번역 사례다."
+          },
+          {
+            "source_id": "C-EN-2020",
+            "version_label": "Act No. 17354, Jun. 9, 2020",
+            "article_525_2_rendering": "the preceding two Articles",
+            "explicit_targets": null,
+            "weight": "상대인용을 유지한 번역이므로 대상 조문을 특정하지 않는다."
+          },
+          {
+            "source_ids": [
+              "C-GUIDE-1",
+              "C-GUIDE-2"
+            ],
+            "weight": "합명회사·합자회사의 주식회사 또는 유한회사와의 합병 안내는 제523조·제524조·제603조를 참조한다. 제525조제2항을 직접 해석한 결정은 아니다."
+          }
+        ],
+        "limits": [
+          "두 영문판의 날짜는 각 번역본의 표제에 적힌 법률의 공포일이다. 영문판과 생활법령 안내에는 법적 구속력이 없다.",
+          "공개적으로 검색한 범위에서 제525조제2항의 전2조가 가리키는 대상을 확정한 판결이나 법제처 해석례를 확인하지 못했다.",
+          "선행연구의 전수 조사, 신규성 판단 및 개별 합병의 효력 판단은 수행하지 않았다."
+        ],
+        "sources": [
+          {
+            "id": "C-CURRENT",
+            "title": "상법 제523조부터 제525조까지, 법률 제21044호",
+            "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260910&lsiSeq=273629",
+            "evidence_role": "현행 검토본"
+          },
+          {
+            "id": "C-HISTORY",
+            "title": "상법 제정·개정문, 법률 제10600호와 제13523호",
+            "url": "https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=001702&lsRvsGubun=all",
+            "evidence_role": "신설 및 명시적 인용으로의 개정"
+          },
+          {
+            "id": "C-2012",
+            "title": "상법 2012-04-15 시행본 제523조의2와 제524조제5호",
+            "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=112502",
+            "evidence_role": "신설 당시 인접 조문의 상대인용"
+          },
+          {
+            "id": "C-EN-2011",
+            "title": "한국법제연구원 영문상법 제10696호 표기본",
+            "url": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=24733",
+            "evidence_role": "참고용 번역"
+          },
+          {
+            "id": "C-EN-2020",
+            "title": "한국법제연구원 영문상법 제17354호 표기본",
+            "url": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=54525",
+            "evidence_role": "참고용 번역"
+          },
+          {
+            "id": "C-EN-NOTICE",
+            "title": "한국법제연구원 영문법령 이용 안내",
+            "url": "https://elaw.klri.re.kr/kor_service/lawTotalSearchSogan.do",
+            "evidence_role": "번역의 법적·공식적 효력 제한"
+          },
+          {
+            "id": "C-GUIDE-1",
+            "title": "찾기쉬운 생활법령정보, 합명회사의 합병",
+            "url": "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?ccfNo=4&cciNo=1&cnpClsNo=2&csmSeq=836",
+            "evidence_role": "실무 안내"
+          },
+          {
+            "id": "C-GUIDE-2",
+            "title": "찾기쉬운 생활법령정보, 합자회사의 합병",
+            "url": "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?ccfNo=4&cciNo=1&cnpClsNo=2&csmSeq=841",
+            "evidence_role": "실무 안내"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "VESTED-PROPERTY-23",
+      "law_title": "귀속재산처리법",
+      "source_article": "23",
+      "source_paragraph": "1",
+      "quote": "전2조에 의하여 계약의 해제를 당하거나 또는 전업, 이주 기타로 인하여 그 계약을 포기하는 자에 대하여는 그 정상에 의하여 좌의 조치를 할 수 있다.",
+      "status": "candidate_only_no_legal_error_confirmed",
+      "is_confirmed_legal_error": false,
+      "is_newly_discovered_legal_error": false,
+      "novelty_assessed": false,
+      "version": {
+        "law_number": "법률 제21065호",
+        "promulgated": "2025-10-01",
+        "effective": "2026-01-02",
+        "lsiSeq": "276095",
+        "current_version_check": "현재 공식 본문 머리말 대조"
+      },
+      "current_preceding_window": [
+        "21",
+        "21_2",
+        "21_3",
+        "22"
+      ],
+      "ordinal_hypothesis_targets": [
+        "21_3",
+        "22"
+      ],
+      "base_number_hypothesis_targets": [
+        "21",
+        "22"
+      ],
+      "target_context": {
+        "21": "매각대금·분납금 미납 시 과태금 징수 또는 계약해제",
+        "21_2": "매각대금·분납금·과태금의 체납처분",
+        "21_3": "1964·1965년의 특정 분납기한과 관련된 계약해제 및 정당한 사유 예외",
+        "22": "소유권 이전 전 관리자의 의무와 위반 시 계약해제",
+        "23": "해제·계약포기 이후 반환·상환·납부·배상 조치"
+      },
+      "branch_history": [
+        {
+          "article": "21_2",
+          "new_article_note_date": "1959-12-18",
+          "basis": "현재 공식 본문 주석"
+        },
+        {
+          "article": "21_3",
+          "new_article_note_date": "1964-12-31",
+          "law_number": "법률 제1675호",
+          "promulgated": "1964-12-31",
+          "effective": "1964-12-31",
+          "basis": "현재 주석 및 공식 개정문 검색 결과의 신설명령·부칙"
+        }
+      ],
+      "later_amendment": {
+        "article": "21_3",
+        "law_number": "법률 제7346호",
+        "date": "2005-01-27",
+        "change": "정당한 사유로 미납한 경우의 예외 단서 추가",
+        "basis": "현재 주석 및 공식 개정문 검색 결과"
+      },
+      "review": "현재 순번 가설과 본조번호 가설의 차이는 확인하였다. 제21조의2도 별도로 신설되었으므로 한 번의 가지조 삽입으로 역사 전체를 단순화하지 않는다. 특수한 과거 분납기한과 위헌결정 이후 개정을 구별해야 하며 정확한 제23조 인용범위는 미확정이다.",
+      "not_checked": [
+        "제23조 인용범위에 관한 판례·유권해석",
+        "위헌결정 원문과 모든 후속 사건에 대한 효과",
+        "제정 당시부터 모든 개정본의 완전한 시계열 비교",
+        "동일 문제의 선행연구와 신규성"
+      ],
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260102&lsiSeq=276095"
+        },
+        {
+          "url": "https://law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=001596&lsRvsGubun=all"
+        }
+      ],
+      "supplemental_review": {
+        "reviewed_on": "2026-12-11",
+        "same_reviewed_version": true,
+        "verified_lsiSeq": "276095",
+        "status": "candidate_only_no_legal_error_confirmed",
+        "authoritative_resolution_found": false,
+        "interpretive_conclusion": "제21조와 제22조 말항 모두 계약해제를 규정하고 제9조제6호도 두 조문을 명시한다. 제21조의2는 징수에 관한 조문이고, 제21조의3은 특정 과거 분납금에 따른 당연해제 규정이다. 제23조의 해제 후 조치가 어느 사유까지 적용되는지 두 가지 계산만으로 확정할 수 없다.",
+        "ordered_window_model": [
+          {
+            "stage": "제21조의2 신설 전의 부분 배열",
+            "window": [
+              "21",
+              "22"
+            ],
+            "last_two": [
+              "21",
+              "22"
+            ]
+          },
+          {
+            "stage": "제21조의2 신설 후, 제21조의3 신설 전",
+            "window": [
+              "21",
+              "21_2",
+              "22"
+            ],
+            "last_two": [
+              "21_2",
+              "22"
+            ]
+          },
+          {
+            "stage": "제21조의3 신설 후의 부분 배열",
+            "window": [
+              "21",
+              "21_2",
+              "21_3",
+              "22"
+            ],
+            "last_two": [
+              "21_3",
+              "22"
+            ]
+          }
+        ],
+        "ordering_limit": "관련 개정 명령으로 구성한 부분 배열의 계산이다. 제정 이후 전 판본을 재구성하거나 각 시기의 법적 인용 범위를 판정한 결과가 아니다.",
+        "amendments": [
+          {
+            "law_number": "법률 제521호",
+            "promulgated": "1959-12-18",
+            "effective": "1960-02-17",
+            "change": "제21조의2를 신설하고 제24조제2항 인용을 개정했다. 해당 개정문에서 제23조의 변경 명령은 확인되지 않았다.",
+            "source_ids": [
+              "V-HISTORY"
+            ]
+          },
+          {
+            "law_number": "법률 제1675호",
+            "promulgated": "1964-12-31",
+            "effective": "1964-12-31",
+            "change": "제21조의3을 신설했다. 1964-06-30까지 내야 할 분납금을 1965-03-31까지 내지 않은 경우의 계약해제 규정이다.",
+            "source_ids": [
+              "V-HISTORY",
+              "V-CURRENT"
+            ]
+          },
+          {
+            "law_number": "법률 제7346호",
+            "promulgated": "2005-01-27",
+            "effective": "2005-01-27",
+            "change": "제21조의3에 정당한 사유로 납부하지 않은 경우의 예외를 추가했다.",
+            "source_ids": [
+              "V-HISTORY",
+              "V-CURRENT",
+              "V-CCOURT"
+            ]
+          }
+        ],
+        "cases_consulted": [
+          {
+            "court": "헌법재판소",
+            "decision_date": "2000-06-01",
+            "case_number": "98헌가13",
+            "scope": "정당한 사유가 있는 미납에도 당연해제를 적용한 제21조의3의 위헌성. 제23조의 상대인용 대상은 판단하지 않았다.",
+            "source_id": "V-CCOURT"
+          },
+          {
+            "court": "대법원",
+            "decision_date": "1964-09-08",
+            "case_number": "63누191",
+            "scope": "제23조에 따른 배상청구조치의 처분성 등. 제21조의3 신설 전 판결이다.",
+            "source_id": "V-SCOURT"
+          },
+          {
+            "court": "서울고등법원",
+            "decision_date": "1968-11-14",
+            "case_number": "68나1206",
+            "scope": "주금납입청구 사건에서 제23조상 조치가 언급된다. 전2조의 범위를 직접 판단한 판시는 확인하지 못했다.",
+            "source_id": "V-HCOURT"
+          }
+        ],
+        "limits": [
+          "두 산정 방식이 모든 해석 가능성을 포괄하지 않는다. 제21조의3의 날짜 요건과 정당한 사유 예외를 별도로 검토해야 한다.",
+          "검토한 공개 자료에서 제23조의 전2조를 직접 확정하는 판결이나 법제처 해석례를 확인하지 못했다.",
+          "제정 이후 전 판본 비교, 후속 사건의 개별 효과, 선행연구의 전수 조사 및 신규성 판단은 수행하지 않았다."
+        ],
+        "sources": [
+          {
+            "id": "V-CURRENT",
+            "title": "귀속재산처리법 제9조제6호 및 제21조부터 제23조까지, 법률 제21065호",
+            "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260102&lsiSeq=276095",
+            "evidence_role": "현행 검토본"
+          },
+          {
+            "id": "V-HISTORY",
+            "title": "귀속재산처리법 제정·개정문, 법률 제521호·제1675호·제7346호",
+            "url": "https://law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=001596&lsRvsGubun=all",
+            "evidence_role": "두 차례의 신설 및 정당한 사유 예외"
+          },
+          {
+            "id": "V-CCOURT",
+            "title": "헌법재판소 2000-06-01 98헌가13",
+            "url": "https://ccourt.go.kr/site/kor/ex/bbs/View.do?bcIdx=941323&cbIdx=1106",
+            "evidence_role": "제21조의3에 관한 헌법재판소 공식 판례 해설"
+          },
+          {
+            "id": "V-SCOURT",
+            "title": "대법원 1964-09-08 선고 63누191 판결",
+            "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=152642",
+            "evidence_role": "제23조에 따른 배상청구조치"
+          },
+          {
+            "id": "V-HCOURT",
+            "title": "서울고등법원 1968-11-14 선고 68나1206 판결",
+            "url": "https://www.law.go.kr/LSW/precInfoP.do?mode=0&precSeq=72389",
+            "evidence_role": "제23조 관련 조치가 언급된 주금납입청구 사건"
+          }
+        ]
+      }
+    }
+  ],
+  "supplemental_review_date": "2026-12-11",
+  "time_zone": "Asia/Seoul",
+  "initial_review_fields_frozen": true,
+  "supplemental_review_scope": "기존 두 후보에 한해 국가법령정보센터의 시행본과 개정문, 관련 재판·해설·번역 자료를 대조했다. 12월 8일 코퍼스 검사와 별도로 진행했으며, 전체 법령의 최신성 또는 판례·문헌의 완전성을 검증하지 않았다."
+}
